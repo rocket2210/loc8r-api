@@ -51,3 +51,4 @@ process.on('SIGTERM', () => {
 
 // 스키마 파일 불러오기
 require('./locations');
+require('./users');

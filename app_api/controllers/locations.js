@@ -14,7 +14,7 @@ const locationsListByDistance = async (req, res) => {
     distanceField: "distance.calculated",
     key: 'coords',
     spherical: true,
-    maxDistance: 20000,
+    maxDistance: 100000,
   };
   if (!lng || !lat) {
     return res
